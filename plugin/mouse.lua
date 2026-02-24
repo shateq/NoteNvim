@@ -1,0 +1,29 @@
+-- vim.cmd [[
+--   aunmenu PopUp
+--
+--   nnoremenu PopUp.Back        <C-t>
+--   amenu     PopUp.URL         gx
+--   amenu     PopUp.-1-         <NOP>
+--   amenu PopUp.Paste <NOP>
+--   amenu PopUp.SelectAll <NOP>
+--
+--   amenu     PopUp.-2-         <NOP>
+--   anoremenu PopUp.Inspect     <cmd>Inspect<CR>
+-- ]]
+--
+-- local group = vim.api.nvim_create_augroup("noter_popupmenu", { clear = true })
+-- vim.api.nvim_create_autocmd("MenuPopup", {
+--   pattern = "*",
+--   group = group,
+--   desc = "Custom right click PopUp",
+--   callback = function()
+--     vim.cmd [[
+--       amenu disable PopUp.Inspect
+--     ]]
+--
+--     -- local urls = require("vim.ui")._get_urls()
+--     -- if vim.startswith(urls[1], "http") then
+--     --   vim.cmd [[amenu enable PopUp.URL]]
+--     -- end
+--   end,
+-- })
